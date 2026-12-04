@@ -25,63 +25,95 @@
 <main>
   <p><a href="index.html">‹ Notelligence</a></p>
   <h1>Notelligence Privacy Policy</h1>
-  <p class="updated">Updated 3 December 2026</p>
-    <section>
+  <p class="updated">Updated 5 December 2026</p>
+    <section id="in-short">
       <h2>In short</h2>
-      <p>Notelligence has no account, no ads, no analytics and no tracking. We (the developer) don&#x27;t run a server and never receive your notes. Your notes stay on your iPad. Something leaves it only when you use one of the tutor&#x27;s features described below: the AI pen, which asks your permission first, and the tutor&#x27;s voice and video, which you turn on yourself.</p>
+      <p>Your notes stay on your iPad. Notelligence never asks for your name or email, and has no ads, no analytics and no tracking. Something leaves your iPad only when you use a feature described below. The main one is the AI pen, which uses Claude, an AI made by Anthropic, and asks your permission first.</p>
+      <p>On one of our plans (Free, Pro or Max), what the AI pen sends passes through our server to Anthropic, and we keep no copy. With your own Claude API key it goes straight to Anthropic, and we never receive it.</p>
     </section>
-    <section>
+    <section id="what-we-collect">
+      <h2>What we collect</h2>
+      <p>We collect user data only to run our plans. The first time you use the AI pen without your own Claude API key, buy a plan or use a promotion code, the app makes an account for this iPad: a random number and a secret, with no name, email or password.</p>
+      <p>For that account, our server keeps: the plan, when it started and when it ends; Apple's reference number for your subscription; which promotion code was used, if any; and for each request to Claude its time, the Claude model, how long it was (a count, not its words) and what it cost.</p>
+      <p>When an account is made, the server also keeps a scrambled form of your internet address, which can't be matched from one day to the next, to stop someone making thousands of accounts.</p>
+      <p>We don't collect your name, email, contacts, location or payment details, and we don't keep your notes, pictures of your pages, your questions or the answers. We don't sell what we collect, and we don't use it for advertising or to train AI.</p>
+    </section>
+    <section id="who-else-receives-something-and-why">
+      <h2>Who else receives something, and why</h2>
+      <p>Anthropic, which makes Claude, the AI: your questions and the pages they're about, to answer them (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>).</p>
+      <p>Supabase, which runs our server: your plan's record is stored there, and what the AI pen sends on a plan passes through (<a href="https://supabase.com/privacy">supabase.com/privacy</a>).</p>
+      <p>Apple: your subscription, if you buy one, and your speech, if your iPad can't turn it into text by itself (<a href="https://www.apple.com/legal/privacy">apple.com/legal/privacy</a>).</p>
+      <p>ElevenLabs, only if you add its key: the words your study buddy says, to speak them (<a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy-policy</a>).</p>
+      <p>LiveAvatar (HeyGen), only if you choose the Realistic character and add its key: the sound of those words, to show a video of them being said.</p>
+      <p>GitHub: which study buddy you download and which free pictures are fetched (<a href="https://docs.github.com/site-policy/privacy-policies">docs.github.com/site-policy/privacy-policies</a>).</p>
+      <p>Wikimedia Commons: a few search words, to find a free picture (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a>).</p>
+      <p>Like any website, each of them sees the internet address a request comes from, and handles what it receives under its own privacy policy. Nobody else receives anything from the app. The sections below say exactly what is sent and when.</p>
+    </section>
+    <section id="what-stays-on-your-ipad">
       <h2>What stays on your iPad</h2>
-      <p>Your notes, imported PDFs and slides, handwriting, typed text, sticky notes, photos you add, lecture recordings, the AI tutor&#x27;s notes, your undo history and your settings are stored on your iPad, protected by iOS&#x27;s encryption and your passcode. Like other app data, they&#x27;re included in your iPad&#x27;s backups (for example iCloud Backup, if you&#x27;ve turned it on in iOS Settings).</p>
-      <p>Your API keys (for Claude, and for ElevenLabs or LiveAvatar if you add them) are kept in your iPad&#x27;s Keychain and stay on this iPad: they don&#x27;t move to another device through a backup. Each key is only ever sent to its own service, to sign in.</p>
+      <p>Your notes, imported PDFs and slides, handwriting, typed text, sticky notes, photos you add, lecture recordings, the AI tutor's notes, your undo history and your settings are stored on your iPad, protected by iOS's encryption and your passcode. Like other app data, they're included in your iPad's backups (for example iCloud Backup, if you've turned it on in iOS Settings).</p>
+      <p>Your API keys (for Claude, and for ElevenLabs or LiveAvatar if you add them) are kept in your iPad's Keychain and stay on this iPad: they don't move to another device through a backup. Each key is only ever sent to its own service, to sign in.</p>
     </section>
-    <section>
+    <section id="the-ai-pen-claude-by-anthropic">
       <h2>The AI pen (Claude by Anthropic)</h2>
-      <p>The AI pen uses Claude, an AI service made by Anthropic, PBC, through your own Claude API key. Before it sends anything, the app asks your permission. When you ask the AI pen something, the app sends Anthropic: your question; a picture of the page you&#x27;re asking about (with your handwriting and anything you marked) and the words on it; text from the pages before and after it; a summary of the folder the note is in, made from the text and handwriting of the notes in that folder; a short list of your earlier questions in that folder; and the tutor&#x27;s short notes on what you&#x27;ve understood in that folder.</p>
-      <p>This is sent directly from your iPad to Anthropic over an encrypted connection. Anthropic processes it under its own terms and privacy policy (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>), as part of your Anthropic account. We never see it.</p>
-      <p>The small interactive pages the tutor makes (sliders and buttons to play with) run sealed off on your iPad: they can&#x27;t connect to the internet, open links or see your other notes.</p>
-      <p>You can stop this at any time: turn off Settings › AI Pen › Send Notes to Claude, or remove your API key.</p>
+      <p>The AI pen uses Claude, an AI service made by Anthropic, PBC, through one of our plans or through your own Claude API key. Before it sends anything, the app asks your permission. When you ask the AI pen something, the app sends Anthropic: your question; a picture of the page you're asking about (with your handwriting and anything you marked) and the words on it; text from the pages before and after it; a summary of the folder the note is in, made from the text and handwriting of the notes in that folder; a short list of your earlier questions in that folder; and the tutor's short notes on what you've understood in that folder.</p>
+      <p>With your own key, this is sent directly from your iPad to Anthropic over an encrypted connection, as part of your Anthropic account, and we never see it. On a plan, it's sent over an encrypted connection to our server, which passes it straight on to Anthropic and the answer straight back (see Plans and our server). Either way, Anthropic processes it under its own terms and privacy policy (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>).</p>
+      <p>The small interactive pages the tutor makes (sliders and buttons to play with) run sealed off on your iPad: they can't connect to the internet, open links or see your other notes.</p>
+      <p>You can stop this at any time: turn off Settings › AI Pen › Send Notes to Claude.</p>
     </section>
-    <section>
-      <h2>The pixel cat</h2>
-      <p>If you choose the Pixel Cat as your tutor character and leave Settings › Tutor › Cat Checks My Writing on, then a few seconds after you stop writing, a picture of the part of the page you just wrote (with the lines just above it) is sent to Anthropic&#x27;s Claude, the same way as the AI pen, to look for a clear mistake. This only happens with Send Notes to Claude on and your Claude API key added. Turn Cat Checks My Writing off to stop it; the cat still walks around and watches.</p>
+    <section id="plans-and-our-server">
+      <h2>Plans and our server</h2>
+      <p>Our server uses your account's record (see What we collect) to know which plan you're on and how much of your week is used. It passes each request on to Anthropic and the answer back, and keeps no copy of either.</p>
+      <p>Subscriptions are bought from Apple: we never see your name or payment details. If you subscribe, your iPad can remind you three days before it renews. The reminder is made on your iPad, and nobody is told about it.</p>
     </section>
-    <section>
+    <section id="the-pixel-pets">
+      <h2>The pixel pets</h2>
+      <p>If you choose a pixel pet as your study buddy and leave Study Buddies › Checks My Writing on, then a few seconds after you stop writing, a picture of the part of the page you just wrote (with the lines just above it) is sent to Anthropic's Claude, the same way as the AI pen, to look for a clear mistake. This only happens with Send Notes to Claude on, and with Pro, Max or your own Claude API key. Turn Checks My Writing off to stop it; the pet still walks around and watches.</p>
+    </section>
+    <section id="study-buddy-downloads-github">
       <h2>Study buddy downloads (GitHub)</h2>
-      <p>Some study buddies are downloaded when you tap Download in Study Buddies (or when the one you&#x27;d chosen isn&#x27;t on this iPad). The app fetches that buddy&#x27;s file from GitHub, which, like any website, sees your iPad&#x27;s internet address and which file was asked for. Nothing about you or your notes is sent. GitHub handles it under its own privacy policy (docs.github.com/site-policy/privacy-policies). Remove a buddy with the bin on its card.</p>
+      <p>Some study buddies are downloaded when you tap Download in Study Buddies (or when the one you'd chosen isn't on this iPad). The app fetches that buddy's file from GitHub, which, like any website, sees your iPad's internet address and which file was asked for. Nothing about you or your notes is sent. GitHub handles it under its own privacy policy (<a href="https://docs.github.com/site-policy/privacy-policies">docs.github.com/site-policy/privacy-policies</a>). Remove a buddy with the bin on its card.</p>
     </section>
-    <section>
+    <section id="pictures-wikimedia-commons-and-bioicons">
       <h2>Pictures (Wikimedia Commons and Bioicons)</h2>
-      <p>When the tutor draws a real thing, like a cell or an organ, the app may look for a freely licensed diagram of it on Wikimedia Commons and in the Bioicons library (hosted on GitHub). Only a short search phrase written by the tutor (for example &quot;mitochondrion diagram&quot;) is sent to them, never your notes. They handle it under their own privacy policies (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a>, <a href="https://docs.github.com/site-policy/privacy-policies">docs.github.com/site-policy/privacy-policies</a>). When a picture is found, that public picture (not your notes) is sent to Claude so it can name the picture&#x27;s parts. Turn this off in Settings › AI Writing › Use Ready-Made Pictures.</p>
+      <p>When the tutor draws a real thing, like a cell or an organ, the app may look for a freely licensed diagram of it on Wikimedia Commons and in the Bioicons library (hosted on GitHub). Only a short search phrase written by the tutor (for example "mitochondrion diagram") is sent to them, never your notes. They handle it under their own privacy policies (<a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">foundation.wikimedia.org/wiki/Policy:Privacy_policy</a>, <a href="https://docs.github.com/site-policy/privacy-policies">docs.github.com/site-policy/privacy-policies</a>). When a picture is found, that public picture (not your notes) is sent to Claude so it can name the picture's parts. Turn this off in Study Buddies › AI Writing › Use Ready-Made Pictures.</p>
     </section>
-    <section>
-      <h2>The tutor&#x27;s voice and video (ElevenLabs, LiveAvatar)</h2>
-      <p>Without an ElevenLabs key, the tutor&#x27;s voice is made on your iPad. If you add an ElevenLabs API key in Settings › Tutor Voice, what the tutor (or the pixel cat) says out loud (the text of the spoken lines, which can quote your notes) is sent to ElevenLabs, Inc. to be spoken in its voice. ElevenLabs handles it under its own terms and privacy policy (<a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy-policy</a>). Remove the key to stop.</p>
-      <p>If you choose the Realistic character and add a LiveAvatar API key, then while the AI pen is out the sound of the tutor&#x27;s spoken lines is sent to LiveAvatar (HeyGen), which sends back live video of the avatar saying them. LiveAvatar handles it under its own terms and privacy policy. Choose another character in Settings › Tutor to stop.</p>
+    <section id="the-tutors-voice-and-video-elevenlabs-liveavatar">
+      <h2>The tutor's voice and video (ElevenLabs, LiveAvatar)</h2>
+      <p>Without an ElevenLabs key, the tutor's voice is made on your iPad. If you add an ElevenLabs API key in Study Buddies › Voice, what the tutor (or a pixel pet) says out loud (the text of the spoken lines, which can quote your notes) is sent to ElevenLabs, Inc. to be spoken in its voice. ElevenLabs handles it under its own terms and privacy policy (<a href="https://elevenlabs.io/privacy-policy">elevenlabs.io/privacy-policy</a>). Remove the key to stop.</p>
+      <p>If you choose the Realistic character and add a LiveAvatar API key, then while the AI pen is out the sound of the tutor's spoken lines is sent to LiveAvatar (HeyGen), which sends back live video of the avatar saying them. LiveAvatar handles it under its own terms and privacy policy. Choose another study buddy to stop.</p>
     </section>
-    <section>
+    <section id="microphone-and-speech">
       <h2>Microphone and speech</h2>
-      <p>If you record a lecture, the recording is saved in the note on your iPad and isn&#x27;t sent anywhere.</p>
-      <p>With the AI pen on, you can speak your question. Your speech is turned into text on your iPad when the iPad supports that; otherwise Apple&#x27;s speech recognition may process it under Apple&#x27;s privacy policy. Only the resulting text is sent to Anthropic, as your question.</p>
+      <p>If you record a lecture, the recording is saved in the note on your iPad and isn't sent anywhere.</p>
+      <p>With the AI pen on, you can speak your question. Your speech is turned into text on your iPad when the iPad supports that; otherwise Apple's speech recognition may process it under Apple's privacy policy. Only the resulting text is sent on, as your question.</p>
       <p>The app only uses the microphone after you allow it, and you can turn this off in iOS Settings › Notelligence.</p>
     </section>
-    <section>
+    <section id="photos">
       <h2>Photos</h2>
-      <p>The app only sees the photos you choose to add to a note. They&#x27;re stored in that note on your iPad.</p>
+      <p>The app only sees the photos you choose to add to a note. They're stored in that note on your iPad.</p>
     </section>
-    <section>
-      <h2>Deleting your data</h2>
-      <p>Deleting a note deletes it with its recordings, photos and undo history. Deleting a folder deletes its notes and the tutor&#x27;s summary, notes and question history for that folder. Deleting the app deletes everything it stored on your iPad. What was sent to Anthropic, ElevenLabs or LiveAvatar is handled under their policies and your accounts with them.</p>
+    <section id="how-long-its-kept-and-deleting-it">
+      <h2>How long it's kept, and deleting it</h2>
+      <p>What's on your iPad is kept until you delete it. Deleting a note deletes it with its recordings, photos and undo history. Deleting a folder deletes its notes and the tutor's summary, notes and question history for that folder.</p>
+      <p>Deleting the app deletes all of your notes and settings from your iPad. The keys in its Keychain (your API keys and your account's secret) can stay there after that, as iOS keeps them for if you install the app again. To remove them, use Remove Key and Delete My Data on Our Server before you delete the app.</p>
+      <p>What's on our server is kept until you delete it: go to Settings › Privacy › Delete My Data on Our Server, and it's gone straight away. While a subscription runs, and for about 90 days after it ends, we keep Apple's reference number for it and how much was used, so that deleting an account can't start a paid week again. The scrambled internet address is deleted when the next account is made on a later day.</p>
+      <p>What was sent to Anthropic, ElevenLabs or LiveAvatar is kept and deleted under their policies and, with your own keys, your accounts with them.</p>
     </section>
-    <section>
+    <section id="if-youre-struggling">
+      <h2>If you're struggling</h2>
+      <p>The tutor and the study buddies are an AI, not a person. They can be wrong, and they aren't a counsellor.</p>
+      <p>If you say you might hurt yourself, the tutor doesn't go on teaching. The app says that it's an AI and shows people you can talk to: a crisis line where you are (for example Lifeline on 13 11 14 in Australia, or 988 in the United States and Canada), the emergency number, and <a href="https://findahelpline.com">findahelpline.com</a> for every other country. The AI is told to stop there instead of answering.</p>
+      <p>The app looks for this on your iPad before a question is sent, and Claude looks for it in the questions it receives. Nothing about it is saved in your notes, in what the tutor remembers or on our server, and nobody is told.</p>
+    </section>
+    <section id="children">
       <h2>Children</h2>
-      <p>We don&#x27;t collect personal information from anyone, children included, because nothing is sent to us. The AI pen sends data to Anthropic only after permission is given on the device.</p>
+      <p>We don't ask anyone, children included, for their name, email or other contact details. The AI pen sends data only after permission is given on the device.</p>
     </section>
-    <section>
+    <section id="changes">
       <h2>Changes</h2>
       <p>If this policy changes, the new version will be in the app and at the same web address, with a new date.</p>
     </section>
-
 </main>
 </body>
 </html>
